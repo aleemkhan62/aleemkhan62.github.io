@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi! I'm a fifth year PhD student at Johns Hopkins University, affiliated with the [Center for Language and Speech Processing](https://www.clsp.jhu.edu){:target="_blank"} and the [Human Language Technology Center of Excellence](https://hltcoe.jhu.edu){:target="_blank"}.
+Hi! I'm a final year PhD student at Johns Hopkins University, affiliated with the [Center for Language and Speech Processing](https://www.clsp.jhu.edu){:target="_blank"} and the [Human Language Technology Center of Excellence](https://hltcoe.jhu.edu){:target="_blank"}.
 I am advised by [Nicholas Andrews](https://www.cs.jhu.edu/~noa/){:target="_blank"} and [Benjamin Van Durme](https://www.cs.jhu.edu/~vandurme/){:target="_blank"}.
 
 My main research interest is in understanding and developing efficient and precise methods for controlling generation from language models. I'm currently most interested in controlling for diversity in generation with applications to improving synthetic data quality and [fine-grained style transfer](https://arxiv.org/pdf/2312.17242){:target="_blank"} (e.g. writing in the style of Aleem). Previously I've worked on developing robust [user representations](https://aclanthology.org/2021.naacl-main.415/){:target="_blank"} for author verification and retrieval.
